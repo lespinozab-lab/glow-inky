@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo · Beauty Glow</title>
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-page="catalogo">
+<main>
+  <div class="titulo-pag"><div class="envoltura">
+    <h1 id="titulo-cat">Todo el catálogo</h1>
+    <p>Productos originales con información de uso y advertencias</p>
+  </div></div>
+  <div class="envoltura catalogo">
+    <form id="filtros" aria-label="Filtros"></form>
+    <div>
+      <div class="barra-cat">
+        <span id="resultados"></span>
+        <button type="button" id="ver-filtros" class="btn-linea" style="padding:8px 18px">Filtros</button>
+        <select id="orden" aria-label="Ordenar">
+          <option value="rel">Relevancia</option>
+          <option value="menor">Precio: menor a mayor</option>
+          <option value="mayor">Precio: mayor a menor</option>
+          <option value="az">Nombre: A–Z</option>
+        </select>
+      </div>
+      <div class="grilla" id="grilla"></div>
+    </div>
+  </div>
+</main>
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

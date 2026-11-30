@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pago y entrega · Beauty Glow</title>
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-page="pago">
+<main>
+  <div class="titulo-pag"><div class="envoltura"><h1>Pago y entrega</h1><p>Solo pedimos los datos necesarios para procesar tu pedido</p></div></div>
+  <div class="envoltura checkout" id="checkout">
+    <form class="form" id="form-pago" novalidate>
+      <fieldset>
+        <legend><span>01</span> Tus datos</legend>
+        <div class="campos">
+          <label class="campo">Nombre y apellido<input name="nombre" required autocomplete="name" maxlength="60"></label>
+          <label class="campo">Celular (WhatsApp)<input name="celular" required type="tel" inputmode="numeric" pattern="9[0-9]{8}" maxlength="9" placeholder="9XXXXXXXX" title="9 dígitos, empieza con 9" autocomplete="tel-national"></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend><span>02</span> Entrega</legend>
+        <div class="opciones">
+          <label class="opcion"><input type="radio" name="entrega" value="local" checked><b>Reparto en Cerro de Pasco</b><small>S/ 5 · gratis desde S/ 150</small></label>
+          <label class="opcion"><input type="radio" name="entrega" value="recojo"><b>Recojo coordinado</b><small>Gratis · te indicamos el punto</small></label>
+          <label class="opcion"><input type="radio" name="entrega" value="provincia"><b>Envío a provincia</b><small>Desde S/ 15 · por operador</small></label>
+        </div>
+        <div class="campos" id="dir-campos" style="margin-top:14px">
+          <label class="campo full">Dirección<input name="direccion" maxlength="120" placeholder="Jr., Av., Mz., Lt., urbanización o distrito" autocomplete="street-address"></label>
+          <label class="campo full">Referencia (opcional)<input name="referencia" maxlength="100" placeholder="Frente a…, color de la puerta…"></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend><span>03</span> Método de pago</legend>
+        <div class="opciones">
+          <label class="opcion"><input type="radio" name="pago" value="Yape" checked><b>Yape</b><small>Te enviamos el número al confirmar</small></label>
+          <label class="opcion"><input type="radio" name="pago" value="Plin"><b>Plin</b><small>Te enviamos el número al confirmar</small></label>
+          <label class="opcion"><input type="radio" name="pago" value="Transferencia bancaria"><b>Transferencia</b><small>Cuenta enviada por WhatsApp</small></label>
+          <label class="opcion"><input type="radio" name="pago" value="Efectivo contra entrega"><b>Efectivo</b><small>Solo reparto local</small></label>
+        </div>
+      </fieldset>
+      <label class="campo full" style="margin-bottom:20px">Nota para tu pedido (opcional)<textarea name="nota" rows="2" maxlength="200" placeholder="Tono, horario de entrega, es para regalo…"></textarea></label>
+      <label class="check"><input type="checkbox" required> Acepto los <a href="politicas.html#terminos" target="_blank">términos de compra</a> y que mis datos se usen solo para procesar este pedido, según la <a href="politicas.html#privacidad" target="_blank">política de privacidad</a> (Ley N.° 29733).</label>
+      <button class="btn-rosa ancho" style="padding:16px">Enviar pedido por WhatsApp</button>
+    </form>
+    <aside class="resumen"><h2>Tu pedido</h2><div id="res-pago"></div><p class="nota">Confirmaremos stock, pago y fecha de entrega por WhatsApp antes de despachar.</p></aside>
+  </div>
+</main>
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,5 +1,6 @@
 // Catálogo de BEAUTY GLOW. Precios y stock ilustrativos (supuestos académicos).
 const WHATSAPP = "51926470738"; // WhatsApp del negocio (51 = Perú + 9 dígitos)
+const TIKTOK = "https://www.tiktok.com/@beautyglow_cosmeticos";
 const ENVIO = { recojo: 0, local: 5, provincia: 15 }; // soles
 const ENVIO_GRATIS_DESDE = 150;
 

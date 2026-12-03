@@ -88,7 +88,7 @@ function pie() {
         <img src="img/logo.webp" alt="Logo Beauty Glow" width="110" height="110">
         <p>Tienda virtual de cosméticos desde Cerro de Pasco, Pasco.</p>
         <div class="redes">
-          <a href="#" aria-label="Instagram">${ico("ig")}</a><a href="#" aria-label="TikTok">${ico("tiktok")}</a><a href="#" aria-label="Facebook">${ico("fb")}</a>
+          <a href="#" aria-label="Instagram">${ico("ig")}</a><a href="${TIKTOK}" target="_blank" rel="noopener" aria-label="TikTok">${ico("tiktok")}</a><a href="#" aria-label="Facebook">${ico("fb")}</a>
         </div>
       </div>
       <div><h4>Beauty Glow</h4><a href="nosotros.html">Quiénes somos</a><a href="catalogo.html">Catálogo</a><a href="catalogo.html?nuevo=1">Novedades</a><a href="catalogo.html?oferta=1">Ofertas</a></div>

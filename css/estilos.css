@@ -1,15 +1,15 @@
 /* BEAUTY GLOW · referente: tocador de perfumería (rosa empolvado + oro rosa del logo) con la vitrina de Aruma (magenta, botones píldora) */
 :root {
-  --fondo: #fff8fa;
-  --rosa-claro: #fdeef3;
-  --rosa: #f6c6d5;
+  --fondo: #fcd6e2;   /* rosa del fondo del logo */
+  --rosa-claro: #f9c3d4;
+  --rosa: #f5a8c0;
   --magenta: #e5007d;
   --magenta-osc: #a8006a;
   --oro: #b9875a;
   --oro-claro: #e8cfb4;
   --tinta: #2e1b19;
   --gris: #77625f;
-  --linea: #f0d9e0;
+  --linea: #f1b4c7;
   --blanco: #ffffff;
   --serif: "Bodoni Moda", "Didot", Georgia, serif;
   --sans: "Jost", "Century Gothic", sans-serif;
@@ -37,7 +37,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.1; marg
 @media (prefers-reduced-motion: reduce) { .cinta-track { animation: none; } }
 
 /* ---------- Cabecera ---------- */
-.cab { background: var(--blanco); border-bottom: 1px solid var(--linea); position: sticky; top: 0; z-index: 20; }
+.cab { background: var(--fondo); border-bottom: 1px solid var(--linea); position: sticky; top: 0; z-index: 20; }
 .cab-in { max-width: var(--ancho); margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; gap: 24px; }
 .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; }
 .marca img { border-radius: 50%; box-shadow: 0 0 0 2px var(--oro-claro); }
@@ -48,7 +48,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.1; marg
 .buscador input { flex: 1; border: 0; padding: 10px 18px; font: inherit; font-size: 15px; background: none; min-width: 0; }
 .buscador input:focus { outline: none; }
 .buscador button { border: 0; background: none; padding: 0 16px; cursor: pointer; color: var(--tinta); }
-.btn-bolsa { position: relative; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--rosa-claro); }
+.btn-bolsa { position: relative; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--blanco); }
 .btn-bolsa .ico { width: 22px; height: 22px; }
 #contador { position: absolute; top: -2px; right: -2px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px; background: var(--magenta); color: #fff; font-size: 12px; font-weight: 600; display: grid; place-items: center; }
 .btn-menu { display: none; border: 0; background: none; padding: 6px; cursor: pointer; }
@@ -180,6 +180,17 @@ button:disabled { opacity: .45; cursor: not-allowed; }
 #aviso { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 140%); z-index: 40; background: var(--tinta); color: #fff; padding: 12px 18px; border-radius: var(--pildora); display: flex; align-items: center; gap: 12px; font-size: 14px; transition: transform .3s; max-width: calc(100vw - 32px); }
 #aviso.ver { transform: translate(-50%, 0); }
 #aviso a { color: var(--rosa); white-space: nowrap; }
+
+/* Ventana «Cómo comprar» */
+#dlg-comprar { border: 0; border-top: 4px solid var(--magenta); border-radius: var(--r); padding: 0; width: min(980px, calc(100vw - 32px)); background: var(--fondo); color: var(--tinta); }
+/* el relleno va en .dlg-in para que un clic en el borde gris (fuera) cierre, y uno dentro no */
+.dlg-in { padding: 34px 34px 30px; }
+#dlg-comprar::backdrop { background: rgba(46, 27, 25, .55); }
+#dlg-comprar h2 { font-size: clamp(32px, 4vw, 48px); margin-bottom: 24px; }
+#dlg-comprar h2 em { color: var(--magenta); }
+#dlg-comprar .pasos { margin-bottom: 26px; }
+.dlg-cerrar { position: absolute; top: 12px; right: 14px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--blanco); font-size: 26px; line-height: 1; cursor: pointer; color: var(--tinta); }
+.dlg-cerrar:hover { background: var(--magenta); color: #fff; }
 
 /* ---------- Páginas internas ---------- */
 .titulo-pag { background: var(--rosa-claro); padding: 46px 0 36px; border-bottom: 1px solid var(--linea); }

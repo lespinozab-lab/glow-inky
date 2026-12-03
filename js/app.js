@@ -92,14 +92,26 @@ function pie() {
         </div>
       </div>
       <div><h4>Beauty Glow</h4><a href="nosotros.html">Quiénes somos</a><a href="catalogo.html">Catálogo</a><a href="catalogo.html?nuevo=1">Novedades</a><a href="catalogo.html?oferta=1">Ofertas</a></div>
-      <div><h4>Servicio al cliente</h4><a href="index.html#como-comprar">Cómo comprar</a><a href="politicas.html#envios">Envíos y entregas</a><a href="politicas.html#cambios">Cambios y devoluciones</a><a href="https://wa.me/${WHATSAPP}" target="_blank" rel="noopener">WhatsApp</a></div>
+      <div><h4>Servicio al cliente</h4><a href="#como-comprar" onclick="event.preventDefault(); $('#dlg-comprar').showModal()">Cómo comprar</a><a href="politicas.html#envios">Envíos y entregas</a><a href="politicas.html#cambios">Cambios y devoluciones</a><a href="https://wa.me/${WHATSAPP}" target="_blank" rel="noopener">WhatsApp</a></div>
       <div><h4>Información legal</h4><a href="politicas.html#privacidad">Política de privacidad</a><a href="politicas.html#terminos">Términos y condiciones</a><a href="politicas.html#reclamos">Reclamos</a>
         <a href="politicas.html#reclamos" class="libro">${ico("libro")}<span>Libro de<br>Reclamaciones</span></a></div>
     </div>
     <div class="pie-legal">© 2026 Beauty Glow · Cerro de Pasco, Perú · Precios en soles e incluyen IGV</div>
   </footer>
   <a class="wsp-flotante" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Hola Beauty Glow, tengo una consulta")}" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">${ico("wsp")}</a>
-  <div id="aviso" role="status" aria-live="polite"></div>`;
+  <div id="aviso" role="status" aria-live="polite"></div>
+  <dialog id="dlg-comprar" aria-labelledby="dlg-titulo" onclick="if (event.target === this) this.close()"><div class="dlg-in">
+    <button class="dlg-cerrar" aria-label="Cerrar" onclick="this.closest('dialog').close()">×</button>
+    <h2 id="dlg-titulo">Cómo <em>comprar</em></h2>
+    <ol class="pasos">
+      <li><b>Elige</b><span>Explora las categorías y revisa uso, ingredientes y advertencias.</span></li>
+      <li><b>Añade a tu bolsa</b><span>Ajusta cantidades y mira el total con envío.</span></li>
+      <li><b>Completa tus datos</b><span>Nombre, celular y dirección o punto de recojo.</span></li>
+      <li><b>Envía por WhatsApp</b><span>Tu pedido llega armado; pagas con Yape, Plin o transferencia.</span></li>
+      <li><b>Recibe</b><span>Preparamos tu paquete y coordinamos la entrega contigo.</span></li>
+    </ol>
+    <a href="catalogo.html" class="btn-rosa">Empezar a comprar</a>
+  </div></dialog>`;
 }
 function pintarContador() { const c = $("#contador"); if (c) { c.textContent = Carrito.unidades(); c.hidden = !Carrito.unidades(); } }
 let avisoT;
